@@ -1,0 +1,1 @@
+TEST only. Serve index.html, panel.js and panel.css from /srv using Caddyfile on a separate HTTPS host. Set PANEL_DOMAIN to an approved DNS name. Do not expose README or configuration files in /srv. No remote execution. Browser and HTTPS acceptance pending.
