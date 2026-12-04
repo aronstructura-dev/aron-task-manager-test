@@ -1,0 +1,12 @@
+{$PANEL_DOMAIN} {
+ root * /srv
+ header {
+ Content-Security-Policy "default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://akztjgyncltxlspksmcr.supabase.co; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+ X-Frame-Options DENY
+ X-Content-Type-Options nosniff
+ Referrer-Policy no-referrer
+ Cache-Control no-store
+ Strict-Transport-Security "max-age=31536000"
+ }
+ file_server
+}
